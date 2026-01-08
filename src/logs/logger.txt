@@ -1,0 +1,36 @@
+[2026-01-08T11:49:33.281Z]--POST--undefined--TypeError: validations.registerSchema.validat is not a function
+[2026-01-08T12:11:58.088Z]--POST--undefined--Cannot read properties of undefined (reading 'status')
+[2026-01-08T12:23:31.479Z]--POST--undefined--bcrypy is not defined
+[2026-01-08T12:27:46.550Z]--POST--undefined--bcrypy is not defined
+[2026-01-08T12:29:28.928Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T12:47:41.490Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T12:47:54.435Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T12:47:55.141Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T12:47:55.476Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T12:48:32.563Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T12:50:40.736Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T12:51:55.661Z]--POST--undefined--bcrypt is not defined
+[2026-01-08T13:00:50.282Z]--POST--undefined--INSERT has more target columns than expressions
+[2026-01-08T13:07:39.253Z]--POST--undefined--Cannot read properties of undefined (reading 'avatar')
+[2026-01-08T13:08:31.588Z]--POST--undefined--Cannot read properties of undefined (reading 'avatar')
+[2026-01-08T13:11:02.975Z]--POST--undefined--files is not defined
+[2026-01-08T13:24:54.396Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:25:34.150Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:25:55.399Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:27:32.487Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:29:09.223Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:29:20.801Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:29:26.913Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:29:47.403Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:30:07.054Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T13:30:20.664Z]--POST--undefined--Cannot read properties of undefined (reading 'name')
+[2026-01-08T14:14:55.447Z]--POST--undefined--extname is not defined
+[2026-01-08T14:15:23.617Z]--POST--undefined--extname is not defined
+[2026-01-08T14:16:12.425Z]--POST--undefined--extname is not defined
+[2026-01-08T14:23:34.048Z]--POST--undefined--ENOENT: no such file or directory, open '/Users/user/Nodejs/3-oy/youtobe/uploads/1767882214046.jpg'
+[2026-01-08T14:26:58.444Z]--POST--undefined--ENOENT: no such file or directory, open '/Users/user/Nodejs/3-oy/youtobe/uploads/1767882418443.jpg'
+[2026-01-08T14:27:36.025Z]--POST--undefined--ENOENT: no such file or directory, open '/Users/user/Nodejs/3-oy/youtobe/uploads/1767882456024.jpg'
+[2026-01-08T14:38:09.129Z]--POST--undefined--next is not defined
+[2026-01-08T14:38:20.124Z]--POST--undefined--next is not defined
+[2026-01-08T14:39:41.755Z]--POST--undefined--next is not defined
+[2026-01-08T14:40:37.518Z]--POST--undefined--next is not defined

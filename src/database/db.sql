@@ -1,0 +1,16 @@
+CREATE DATABASE youtube;
+
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    username VARCHAR(50)  NOT NULL,
+    password VARCHAR(255) NOT NULL,
+    avatar VARCHAR(255)
+);
+
+CREATE TABLE files (
+    id SERIAL PRIMARY KEY,
+    user_id INT REFERENCES users(id) ON DELETE CASCADE,
+    file_name VARCHAR(255) NOT NULL,
+    size VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT (CURRENT_TIMESTAMP)
+);
